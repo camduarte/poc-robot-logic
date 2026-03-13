@@ -11,7 +11,7 @@ Para verificar tu sesión, ejecuta:
 `echo $XDG_SESSION_TYPE`
 
 ## 🛠️  Requisitos de Desarrollo
-* **JDK:** 25
+* **JDK:** 21
 * **Maven:** 3.9.x
 * **SO:** Ubuntu 24.04 (o compatible con Xorg)
 
