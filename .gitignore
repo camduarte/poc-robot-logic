@@ -1,0 +1,28 @@
+# Compilados de Java (Bytecode)
+*.class
+
+# Carpeta de salida de Maven
+target/
+
+# Eclipse
+.settings/
+.project
+.classpath
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# Sistema y Otros
+.DS_Store
+*.log
+*.swp
